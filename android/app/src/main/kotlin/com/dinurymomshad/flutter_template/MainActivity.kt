@@ -1,4 +1,4 @@
-package com.dinurymomshad.flutter_template
+package com.dinurymomshad.morning_news
 
 import io.flutter.embedding.android.FlutterActivity
 
