@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.dinurymomshad.morning_news"
+    namespace = "com.example.morning_news"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -21,7 +21,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.dinurymomshad.morning_news"
+        applicationId = "com.example.morning_news"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -35,6 +35,29 @@ android {
             // TODO: Add your own signing config for the release build.
             // Signing with the debug keys for now, so `flutter run --release` works.
             signingConfig = signingConfigs.getByName("debug")
+        }
+    }
+
+
+    flavorDimensions += "default"
+
+    productFlavors {
+        create("dev") {
+            resValue("string", "app_name", "Morning News Dev")
+            dimension = "default"
+            applicationId = "com.example.morning_news_dev"
+        }
+
+        create("uat") {
+            resValue("string", "app_name", "Morning News UAT")
+            dimension = "default"
+            applicationId = "com.example.morning_news_uat"
+        }
+
+        create("prod") {
+            resValue("string", "app_name", "Morning News")
+            dimension = "default"
+            applicationId = "com.example.morning_news"
         }
     }
 }
