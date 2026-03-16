@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "660150018829",
+    "project_id": "morning-news-1e6b1",
+    "storage_bucket": "morning-news-1e6b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:660150018829:android:4314ffebdf3bdf2c9fc644",
+        "android_client_info": {
+          "package_name": "com.example.morning_news"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq-hC2t-ZwsEpAC9dp3ie-ChVevqcv8QQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
