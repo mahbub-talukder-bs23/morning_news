@@ -30,7 +30,15 @@ void runMainApp(FirebaseOptions firebaseOptions) async {
 
   // You may set the permission requests to "provisional" which allows the user
   // to choose what type of notifications they would like to receive.
-  await FirebaseMessaging.instance.requestPermission(provisional: true);
+  await FirebaseMessaging.instance.requestPermission(
+    alert: true,
+    announcement: false,
+    badge: true,
+    carPlay: false,
+    criticalAlert: false,
+    provisional: false,
+    sound: true,
+  );
 
   // For apple platforms, make sure the APNS token is available before making
   // any FCM plugin API calls

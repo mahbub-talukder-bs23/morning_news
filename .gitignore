@@ -146,3 +146,5 @@ app.*.symbols
 .fvm/
 .fvmrc
 
+# Duplicate Google Service Info
+ios/Runner/GoogleService-Info.plist
